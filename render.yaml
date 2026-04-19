@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bank-api
+    runtime: docker
+    envVars:
+      - key: PORT
+        value: 10000
+    plan: free
+    healthCheckPath: /api/v1/accounts
